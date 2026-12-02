@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Figure Worlds Support</title>
+<meta name="description" content="Figure Worlds: walk a friendly 3D figure around five little worlds. No missions, no locks, nothing to fail.">
+<style>
+:root{--bg:#faf7f2;--card:#ffffff;--ink:#2b2b2b;--muted:#6b6560;--accent:#3f9a5c;--accent-soft:#dff1e3;--line:#ece5dc}
+@media (prefers-color-scheme: dark){:root{--bg:#1c1a18;--card:#262320;--ink:#f1ece6;--muted:#b3aba2;--accent:#6cc488;--accent-soft:#1f3326;--line:#36312c}}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--accent)}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+header{padding:56px 0 24px;text-align:center}
+.badge{display:inline-block;background:var(--accent-soft);color:var(--accent);font-weight:600;font-size:14px;padding:4px 12px;border-radius:999px;margin-bottom:14px}
+h1{font-size:44px;line-height:1.1;margin:0 0 12px;letter-spacing:-.02em}
+.lead{font-size:20px;color:var(--muted);max-width:640px;margin:0 auto}
+.pills{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:20px}
+.cta{display:inline-block;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;padding:14px 24px;border-radius:14px;margin-top:22px}
+.cta small{display:block;font-weight:400;font-size:12px;opacity:.75}
+.pills span{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 14px;font-size:15px}
+.gallery{display:flex;gap:18px;overflow-x:auto;padding:28px 4px 20px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.shot{flex:0 0 auto;width:210px;scroll-snap-align:center;text-align:center;margin:0}
+.shot img{width:100%;border-radius:28px;border:6px solid var(--ink);background:var(--card);display:block;box-shadow:0 10px 30px rgba(0,0,0,.12)}
+.shot figcaption{font-size:14px;color:var(--muted);margin-top:10px}
+h2{font-size:28px;margin:48px 0 16px;letter-spacing:-.01em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}
+.card h3{margin:0 0 6px;font-size:18px}
+.card p{margin:0;color:var(--muted);font-size:16px}
+.num{font-size:30px;font-weight:700;color:var(--accent);line-height:1}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px 16px 60px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:18px;top:14px;width:28px;height:28px;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:15px}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600}
+details p{margin:10px 0 0;color:var(--muted)}
+.contact{background:var(--accent-soft);border-radius:24px;padding:28px;text-align:center;margin:48px 0}
+.contact a.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;padding:12px 22px;border-radius:999px;margin-top:8px}
+footer{text-align:center;color:var(--muted);font-size:14px;padding:8px 0 40px}
+@media (max-width:600px){h1{font-size:34px}.lead{font-size:18px}.shot{width:170px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="badge">iPhone and iPad</div>
+  <h1>Figure Worlds</h1>
+  <p class="lead">Walk a friendly 3D figure around little worlds. Explore a village, a forest pond, a snowy hill, a robot workshop and a night carnival. No missions, no locks, nothing to fail. Every place is open from the start.</p>
+  <div class="pills"><span>No ads</span><span>No accounts</span><span>No tracking</span><span>Works offline</span><span>Gentle sounds</span></div>
+</header>
+
+<h2>Five places to explore</h2>
+<div class="grid">
+  <div class="card"><h3>Cozy Village</h3><p>Little houses, a big house to walk into, paths and gardens.</p></div>
+  <div class="card"><h3>Forest Pond</h3><p>Trees, rocks and a pond where sea creatures can swim.</p></div>
+  <div class="card"><h3>Snowy Hill</h3><p>Snow, pine trees and an igloo to peek into.</p></div>
+  <div class="card"><h3>Robot Workshop</h3><p>Machines, ramps and room for robots to roll around.</p></div>
+  <div class="card"><h3>Night Carnival</h3><p>Lights, music and rides under the stars.</p></div>
+</div>
+
+<h2>Play your way</h2>
+<div class="grid">
+  <div class="card"><h3>Pick a figure</h3><p>Animals, dinosaurs, creatures, robots and animatronics from Figure Shelf.</p></div>
+  <div class="card"><h3>Dress it up</h3><p>Change colors and patterns and add hats, glasses and more.</p></div>
+  <div class="card"><h3>A friend comes along</h3><p>A friendly animal wanders around each place with you.</p></div>
+  <div class="card"><h3>Dance to the music</h3><p>Each place has its own gentle dance tune.</p></div>
+</div>
+
+<h2>How to use it</h2>
+<ol class="steps">
+  <li><b>Walk around:</b> tap anywhere on the ground and your figure walks there.</li>
+  <li><b>Look around:</b> drag with one finger to turn the camera, which follows behind your figure.</li>
+  <li><b>Change places:</b> tap the map button and pick a picture of the place you want to visit.</li>
+  <li><b>Change your figure:</b> open the figure chooser to pick someone new, or change their colors and accessories.</li>
+</ol>
+
+<h2>Common questions</h2>
+<details><summary>How do I turn sound off?</summary><p>Tap the speaker button at the top of the screen.</p></details>
+<details><summary>Are there levels or things to unlock?</summary><p>No. Every place and every figure is open from the start, and there is nothing to fail.</p></details>
+<details><summary>Where is the parents' info?</summary><p>Press and hold the small "i" button for 3 seconds. It shows the version, the privacy policy and this page.</p></details>
+<details><summary>Does the app collect any data?</summary><p>No. There are no accounts, ads or analytics, and the app doesn't use the camera or microphone. See the <a href="privacy.html">Privacy Policy</a>.</p></details>
+<details><summary>Is this related to Figure Shelf?</summary><p>Yes. Figure Worlds is a sibling app with the same figures. <a href="../support.html">Figure Shelf</a> lets you look at them up close and see them in your room.</p></details>
+
+<div class="contact">
+  <h2 style="margin-top:0">Need help?</h2>
+  <p>Send us a note and we'll reply within a few days.</p>
+  <a class="btn" href="mailto:support@brightsteps.app">support@brightsteps.app</a>
+</div>
+
+<footer><a href="privacy.html">Privacy Policy</a> · © 2026 Fedir Plotnikov</footer>
+</div>
+</body>
+</html>

@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Figure Worlds</title>
-<meta name="description" content="Figure Worlds: walk a friendly 3D figure around six little worlds, from a cozy village to a volcano valley full of dinosaurs. No missions, no locks, nothing to fail.">
+<meta name="description" content="Figure Worlds: walk a friendly 3D figure around eight little worlds, from a cozy village to a sunny beach and a quiet moon. No missions, no locks, nothing to fail.">
 <meta property="og:title" content="Figure Worlds">
-<meta property="og:description" content="Six little 3D worlds to wander with your favourite figure. No ads, no accounts, no tracking.">
+<meta property="og:description" content="Eight little 3D worlds to wander with your favourite figure. No ads, no accounts, no tracking.">
 <meta property="og:image" content="img/hero.jpg">
 <style>
 :root{--bg:#faf7f2;--card:#ffffff;--ink:#2b2b2b;--muted:#6b6560;--accent:#3f9a5c;--accent-soft:#dff1e3;--line:#ece5dc}
@@ -62,7 +62,7 @@ footer a{color:var(--muted);margin-right:16px}
   .feature.flip .text{order:0}
   .feature ul{display:inline-block;text-align:left}
 }
-@media (max-width:600px){h1{font-size:38px}.lead{font-size:18px}nav .links a{margin-left:14px;font-size:15px}.calm{padding:24px}h2{font-size:28px}}
+@media (max-width:600px){h1{font-size:38px}.lead{font-size:18px}nav .brand{font-size:16px;white-space:nowrap}nav .links{white-space:nowrap}nav .links a{margin-left:9px;font-size:13px}.calm{padding:24px}h2{font-size:28px}}
 </style>
 <style>
 .brand img{width:30px;height:30px;border-radius:8px;vertical-align:-8px;margin-right:8px}
@@ -79,7 +79,7 @@ footer a{color:var(--muted);margin-right:16px}
 .shot{flex:0 0 auto;width:220px;scroll-snap-align:center;text-align:center;margin:0}
 .shot img{width:100%;border-radius:28px;border:6px solid var(--ink);background:var(--card);display:block;box-shadow:0 10px 30px rgba(0,0,0,.12)}
 .shot figcaption{font-size:14px;color:var(--muted);margin-top:10px}
-.places{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.places{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
 @media (max-width:860px){.places{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:600px){.shot{width:170px}}
 </style>
@@ -96,43 +96,62 @@ footer a{color:var(--muted);margin-right:16px}
   <div>
     <div class="badge">For iPhone and iPad</div>
     <h1>Little worlds to wander.</h1>
-    <p class="lead">Pick a friendly 3D figure and walk it anywhere: a cozy village, a forest pond, a snowy hill, a robot workshop, a night carnival and a valley full of dinosaurs. No missions, no locks, nothing to fail.</p>
+    <p class="lead">Pick a friendly 3D figure and walk it anywhere: a cozy village, a forest pond, a snowy hill, a robot workshop, a night carnival, a dinosaur valley, a sunny beach and a quiet moon. No missions, no locks, nothing to fail.</p>
     <a class="cta" href="https://apps.apple.com/app/apple-store/id6842160174?pt=128904212&amp;ct=release&amp;mt=8">Download<small>on the App Store</small></a>
     <div class="pills"><span>No ads</span><span>No accounts</span><span>No tracking</span><span>Works offline</span><span>No reading needed</span></div>
   </div>
   <div class="phones" aria-hidden="true">
-    <img class="phone back" src="img/01_village.jpg" alt="">
-    <img class="phone front" src="img/02_dino_valley.jpg" alt="">
+    <img class="phone back" src="img/08_beach.jpg" alt="">
+    <img class="phone front" src="img/09_moon.jpg" alt="">
   </div>
 </div>
 
 <img class="heroimg" src="img/hero.jpg" alt="Dino Valley: a T. rex and a Stegosaurus in a clearing with caves, palm trees and a smoking volcano">
 
 <section>
-  <h2>Six places, all open</h2>
+  <div class="calm">
+    <h2>New in version 1.1</h2>
+    <p style="margin:0 0 20px">On the App Store since December 23, 2026.</p>
+    <div class="grid">
+      <div><h3>Two new places</h3><p>Sunny Beach, with a reef under the sea, and Quiet Moon, with a slow rocket and high, soft jumps.</p></div>
+      <div><h3>Rides</h3><p>Drive a little car, a train, a sailboat or a moon buggy, or ride a big dinosaur.</p></div>
+      <div><h3>Sky and weather</h3><p>Sun, sunset, stars, quiet rain, snow or a rainbow in every place. No thunder and no lightning.</p></div>
+      <div><h3>More friends</h3><p>Up to four friends follow along and copy your moves.</p></div>
+      <div><h3>Musical garden</h3><p>Step on flowers and stones in the Cozy Village, and each plays a soft note.</p></div>
+      <div><h3>Spoken names</h3><p>Pick a figure to hear its name in a calm voice. The voice has its own off switch.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Eight places, all open</h2>
   <p class="sub">Tap the map button and jump anywhere. Every place is open from the very first tap.</p>
-  <div class="map" role="img" aria-label="A map of the six places in Figure Worlds, joined by a dotted walking path">
+  <div class="map" role="img" aria-label="A map of the eight places in Figure Worlds, joined by a dotted walking path">
     <svg viewBox="0 0 960 420" xmlns="http://www.w3.org/2000/svg">
       <defs>
         <radialGradient id="sea" cx="50%" cy="50%" r="70%"><stop offset="0" stop-color="#cfeaf5"/><stop offset="1" stop-color="#a9d6ea"/></radialGradient>
       </defs>
       <rect width="960" height="420" rx="22" fill="url(#sea)"/>
-      <path class="walk" d="M150 140 C 260 90, 330 110, 400 150 S 560 230, 620 140 S 780 80, 820 160 S 760 330, 640 320 S 420 360, 340 310 S 120 330, 150 140" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+      <path class="walk" d="M150 140 C 260 90, 330 110, 400 150 S 560 230, 620 140 S 780 80, 830 180 S 900 320, 835 330 S 720 330, 640 320 S 420 360, 340 310 S 190 350, 122 320 S 90 200, 150 140" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
       <g class="place"><ellipse cx="150" cy="150" rx="95" ry="60" fill="#b9e08f"/><rect x="118" y="118" width="30" height="24" fill="#f2c48d"/><path d="M114 120 l19 -16 l19 16z" fill="#d9644a"/><rect x="156" y="124" width="26" height="20" fill="#f6e2b8"/><path d="M152 126 l17 -14 l17 14z" fill="#5a8fd6"/><text class="lbl" x="150" y="185" text-anchor="middle">🏡 Village</text></g>
       <g class="place"><ellipse cx="400" cy="160" rx="90" ry="58" fill="#8fcf7f"/><ellipse cx="410" cy="160" rx="40" ry="18" fill="#6fb8e0"/><circle cx="355" cy="135" r="16" fill="#3f8a4a"/><circle cx="455" cy="132" r="14" fill="#3f8a4a"/><text class="lbl" x="400" y="200" text-anchor="middle">🦆 Forest Pond</text></g>
       <g class="place"><ellipse cx="640" cy="140" rx="90" ry="58" fill="#f4f8fb"/><path d="M600 150 l40 -50 l40 50z" fill="#ffffff" stroke="#c9dbe6" stroke-width="2"/><path d="M660 150 a18 14 0 0 1 36 0z" fill="#e3eef5" stroke="#c9dbe6" stroke-width="2"/><text class="lbl" x="640" y="180" text-anchor="middle">❄️ Snowy Hill</text></g>
       <g class="place"><ellipse cx="830" cy="190" rx="80" ry="54" fill="#c9ccd3"/><circle cx="810" cy="175" r="16" fill="none" stroke="#7b8494" stroke-width="7" stroke-dasharray="6 5"/><rect x="835" y="165" width="26" height="22" rx="4" fill="#f2b84b"/><text class="lbl" x="830" y="228" text-anchor="middle">🤖 Workshop</text></g>
       <g class="place"><ellipse cx="640" cy="320" rx="95" ry="58" fill="#3a3560"/><circle cx="615" cy="300" r="24" fill="none" stroke="#f7d36b" stroke-width="4"/><path d="M660 315 l18 -26 l18 26z" fill="#e8743b"/><circle cx="700" cy="280" r="3" fill="#fff"/><circle cx="580" cy="275" r="2.5" fill="#fff"/><text class="lbl" x="640" y="360" text-anchor="middle" style="fill:#fff">🎠 Night Carnival</text></g>
       <g class="place"><ellipse cx="340" cy="310" rx="105" ry="62" fill="#e5c992"/><path d="M300 300 l40 -62 l40 62z" fill="#8a6a55"/><path d="M328 252 l12 -14 l12 14z" fill="#f08a2c"/><path d="M336 236 q-10 -24 6 -40 q8 18 -6 40" fill="#d9d4cf" opacity=".85"/><path d="M262 312 q8 -30 4 -44 M266 268 q-14 4 -20 12 M266 268 q14 0 22 10" stroke="#3f8a4a" stroke-width="4" fill="none"/><path d="M392 318 a16 12 0 0 1 32 0z" fill="#4b3b33"/><text class="lbl" x="340" y="352" text-anchor="middle">🌋 Dino Valley</text></g>
+      <g class="place"><ellipse cx="835" cy="332" rx="85" ry="56" fill="#a9acc4"/><ellipse cx="792" cy="322" rx="15" ry="6" fill="#8c90ad"/><ellipse cx="880" cy="334" rx="12" ry="5" fill="#8c90ad"/><path d="M822 336 l-9 9 v-16z M848 336 l9 9 v-16z" fill="#e0646c"/><path d="M822 338 v-32 q13 -26 26 0 v32z" fill="#f4f6fb"/><path d="M822 306 q13 -26 26 0z" fill="#e0646c"/><circle cx="835" cy="318" r="5" fill="#6fb8e0"/><text class="lbl" x="835" y="368" text-anchor="middle">🚀 Quiet Moon</text></g>
+      <g class="place"><ellipse cx="122" cy="325" rx="95" ry="58" fill="#f6e3a6"/><path d="M48 300 q74 -52 148 0 q-37 14 -74 4 t-74 -4z" fill="#6cc5e6"/><path d="M128 294 h34 l-7 11 h-20z" fill="#c9783f"/><path d="M144 292 v-30 l17 26z" fill="#fff" stroke="#c9dbe6"/><path d="M78 334 v-24" stroke="#8a6a55" stroke-width="3"/><path d="M58 314 q20 -26 40 0z" fill="#e0646c"/><text class="lbl" x="122" y="358" text-anchor="middle">🏖️ Sunny Beach</text></g>
     </svg>
   </div>
   <div class="places" style="margin-top:16px">
-    <div class="shelf"><h3>🏡 Cozy Village</h3><p>A big house to walk into, a fountain, swings and a slide</p></div>
+    <div class="shelf"><h3>🏡 Cozy Village</h3><p>A big house to walk into, a fountain, a slide and a musical garden</p></div>
     <div class="shelf"><h3>🦆 Forest Pond</h3><p>A boat to ride, and sea creatures that swim</p></div>
     <div class="shelf"><h3>❄️ Snowy Hill</h3><p>Pine trees, snow and an igloo to peek into</p></div>
     <div class="shelf"><h3>🤖 Robot Workshop</h3><p>A conveyor, a crane and a marble run</p></div>
     <div class="shelf"><h3>🎠 Night Carnival</h3><p>A carousel, a ferris wheel and twinkly lights</p></div>
     <div class="shelf"><h3>🌋 Dino Valley</h3><p>Palms, glowing crystal caves and a sleepy volcano</p></div>
+    <div class="shelf"><h3>🏖️ Sunny Beach</h3><p>Walk into the sea, visit the reef and sail a boat</p></div>
+    <div class="shelf"><h3>🚀 Quiet Moon</h3><p>A slow rocket, a buggy to drive and a moon base</p></div>
   </div>
 </section>
 
@@ -140,9 +159,13 @@ footer a{color:var(--muted);margin-right:16px}
   <h2>See it in action</h2>
   <p class="sub">Real screenshots from the app.</p>
   <div class="gallery">
-    <figure class="shot"><img src="img/01_village.jpg" alt="A figure and a friend in the village" loading="lazy"><figcaption>Walk with a friend</figcaption></figure>
+    <figure class="shot"><img src="img/09_moon.jpg" alt="A bunny and a koala on the Moon, next to a rocket" loading="lazy"><figcaption>Visit the Moon</figcaption></figure>
+    <figure class="shot"><img src="img/08_beach.jpg" alt="A turtle, a penguin and a capybara on the beach, next to a sailboat" loading="lazy"><figcaption>Play by the sea</figcaption></figure>
+    <figure class="shot"><img src="img/11_car_rain.jpg" alt="A bunny, a fox and a kitty in a red car in the rain, with the sky buttons open" loading="lazy"><figcaption>Drive in the rain</figcaption></figure>
+    <figure class="shot"><img src="img/12_garden.jpg" alt="A bunny and a kitty in the musical garden" loading="lazy"><figcaption>Step on musical flowers</figcaption></figure>
+    <figure class="shot"><img src="img/01_village.jpg" alt="A fox by the village fountain" loading="lazy"><figcaption>Stroll in the village</figcaption></figure>
     <figure class="shot"><img src="img/02_dino_valley.jpg" alt="Dino Valley with palms, rocks and a volcano" loading="lazy"><figcaption>Explore Dino Valley</figcaption></figure>
-    <figure class="shot"><img src="img/03_pond.jpg" alt="The forest pond with a boat" loading="lazy"><figcaption>Ride the boat</figcaption></figure>
+    <figure class="shot"><img src="img/03_pond.jpg" alt="The forest pond with a boat, under a rainbow" loading="lazy"><figcaption>Ride the boat</figcaption></figure>
     <figure class="shot"><img src="img/06_snow.jpg" alt="A penguin and a bear on Snowy Hill" loading="lazy"><figcaption>Play in the snow</figcaption></figure>
     <figure class="shot"><img src="img/07_workshop.jpg" alt="A kitty and an excavator robot in the Robot Workshop" loading="lazy"><figcaption>Visit the robots</figcaption></figure>
     <figure class="shot"><img src="img/04_carnival.jpg" alt="The night carnival with a carousel" loading="lazy"><figcaption>Dance at the carnival</figcaption></figure>
@@ -155,11 +178,19 @@ footer a{color:var(--muted);margin-right:16px}
     <div class="text">
       <h3>Easy for small hands</h3>
       <p>Tap the ground and your figure walks there. Drag to look around. That's it.</p>
-      <ul><li>The camera follows behind your figure</li><li>Tap toys to play: fountains, lamps, balls, rides</li><li>A friend animal wanders along with you</li></ul>
+      <ul><li>The camera follows behind your figure</li><li>Tap toys to play: fountains, lamps, balls, rides</li><li>Up to four friends follow along and copy your moves</li></ul>
     </div>
     <img src="img/03_pond.jpg" alt="A figure walking by the pond" loading="lazy">
   </div>
   <div class="feature flip">
+    <div class="text">
+      <h3>Climb on and go</h3>
+      <p>Tap a ride to climb on, then tap the ground to drive there. Friends can come along.</p>
+      <ul><li>A little car, a train, a sailboat, a moon buggy and a big dinosaur</li><li>Tap your own figure to climb off</li><li>Pick the sky you like: sun, stars, rain, snow or a rainbow</li></ul>
+    </div>
+    <img src="img/10_buggy.jpg" alt="A bunny and a fox driving a moon buggy over a crater" loading="lazy">
+  </div>
+  <div class="feature">
     <div class="text">
       <h3>The whole Figure Shelf gang</h3>
       <p>Animals, dinosaurs, imaginary creatures, robots and animatronics, all ready to explore.</p>
@@ -176,7 +207,7 @@ footer a{color:var(--muted);margin-right:16px}
       <div><h3>Nothing to unlock</h3><p>Every place and every figure is open from the start.</p></div>
       <div><h3>Nothing to fail</h3><p>No missions, timers, scores or game-over screens.</p></div>
       <div><h3>Private</h3><p>No ads, no accounts, no analytics. No camera or microphone. Works offline.</p></div>
-      <div><h3>Parents' corner</h3><p>Info and links sit behind a 3-second press so little fingers stay in the app.</p></div>
+      <div><h3>No links out</h3><p>Nothing in the app opens a web page, so little fingers stay in the app.</p></div>
     </div>
   </div>
 </section>
